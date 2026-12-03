@@ -3,11 +3,14 @@
 Static project page for the NeurIPS 2026 paper:
 
 ```bibtex
-@inproceedings{yousaf2026safe,
-  title     = {Safe in Its Own Words: Self-Guided Safety Alignment for Multimodal Reasoning Models},
-  author    = {Yousaf, Adeel and Chakraborty, Souradip and Shah, Mubarak and Bedi, Amrit Singh},
-  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
-  year      = {2026}
+@misc{yousaf2026safewordsselfguidedsafety,
+      title={Safe in Its Own Words: Self-Guided Safety Alignment for Multimodal Reasoning Models}, 
+      author={Adeel Yousaf and Souradip Chakraborty and Mubarak Shah and Amrit Singh Bedi},
+      year={2026},
+      eprint={2611.40302},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.40302}, 
 }
 ```
 
